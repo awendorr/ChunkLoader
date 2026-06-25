@@ -1,0 +1,3 @@
+com\davud\chunkloader\ChunkLoaderPlugin.class
+com\davud\chunkloader\commands\ChunkLoaderCommand.class
+com\davud\chunkloader\DataManager.class

@@ -1,0 +1,18 @@
+# ChunkLoader Configuration
+
+# Maximum chunks a player can keep loaded at the same time
+# Players with chunkloader.bypass permission (OPs by default) bypass this limit.
+max-chunks-per-player: 2
+
+# Messages
+messages:
+  chunk_added: "§aBu chunk başarıyla sürekli yüklü (force-loaded) olarak işaretlendi!"
+  chunk_removed: "§cBu chunk artık sürekli yüklü (force-loaded) değil."
+  already_loaded: "§eBu chunk zaten sizin tarafınızdan sürekli yüklü olarak işaretlenmiş."
+  not_loaded: "§eBu chunk zaten sizin tarafınızdan yüklenmemiş."
+  limit_reached: "§cMaksimum chunk yükleme sınırına ulaştınız! (Maksimum: {limit})"
+  no_permission: "§cBu komutu kullanmak için yetkiniz yok!"
+  list_header: "§a--- Yüklü Chunklarınız ({count}) ---"
+  list_item: "§e- Dünya: {world}, X: {x}, Z: {z}"
+  list_empty: "§eHiç yüklü chunk'ınız yok."
+  invalid_usage: "§cGeçersiz kullanım. Doğru kullanım: /cl <ekle|sil|liste>"

@@ -1,0 +1,16 @@
+name: ChunkLoader
+version: 1.0
+main: com.davud.chunkloader.ChunkLoaderPlugin
+api-version: '1.21'
+commands:
+  chunkloader:
+    description: Manage force-loaded chunks.
+    aliases: [cl]
+    usage: /chunkloader <add|remove|list>
+permissions:
+  chunkloader.use:
+    description: Allows use of chunkloader commands
+    default: true
+  chunkloader.bypass:
+    description: Bypasses chunkloader limit
+    default: op
