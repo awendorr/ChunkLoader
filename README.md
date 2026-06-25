@@ -8,3 +8,7 @@
 - `/chunkloader list` (veya `/cl list`): Sizin tarafınızdan yüklenmiş (kaydedilmiş) olan tüm Chunk'ları listeler.
 
 ✅ **Sürüm Uyumluluğu:** Bu eklenti, **Minecraft 1.21.11** sürümünde bizzat test edilmiş ve kusursuz çalıştığı onaylanmıştır.
+
+
+## 📥 İndir
+[Eklentiyi İndirmek İçin Tıklayın (ChunkLoader-1.0.jar)](target/ChunkLoader-1.0.jar)
